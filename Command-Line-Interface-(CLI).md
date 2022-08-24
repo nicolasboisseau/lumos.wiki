@@ -1,5 +1,3 @@
-# Command-line Interface (CLI)
-
 The Lumos program is entirely controlled from the terminal. Once installed, you will be able to start the program with the ```lumos``` command, followed by an operation mode, and some arguments.
 
 To see the most up-to-date documentation on the CLI, always run the ```$ lumos --help``` command, and ```$ lumos <arg> --help``` for more detailed documentation on a specific command/argument.
